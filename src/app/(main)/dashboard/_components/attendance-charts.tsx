@@ -66,11 +66,12 @@ export default function AttendanceCharts() {
                         {payload?.map((entry) => (
                             <div key={`item-${entry.value}`} className="flex items-center gap-2 text-sm">
                             <span className="h-2 w-2 rounded-full" style={{ backgroundColor: entry.color }} />
-                            {entry.value} ({ (pieData.find(d => d.name === entry.value)?.value) })
+                            {entry.value} ({entry.payload.value})
                             </div>
                         ))}
                         </div>
                     )} />
+                </PieChart>
                 </ChartContainer>
             </CardContent>
         </Card>
